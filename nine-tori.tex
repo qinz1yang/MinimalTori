@@ -1,0 +1,1280 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,enumitem,mathrsfs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem*{theoremA}{Theorem A}
+\newtheorem{lemma}{Lemma}[section]
+\theoremstyle{definition}
+\newtheorem{setting}[lemma]{Setting}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\Area}{Area}
+\DeclareMathOperator{\ind}{ind}
+\DeclareMathOperator{\supp}{spt}
+\newcommand{\G}{\mathfrak G}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\FF}{\mathbb F_2}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\RP}{\mathbb{RP}}
+\newcommand{\radT}{\mathsf T}
+\newcommand{\eps}{\varepsilon}
+\pagestyle{plain}
+\setlength{\emergencystretch}{2em}
+\title{Existence of nine embedded minimal tori in $S^3$ with a bumpy metric}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\section{Theorem and conventions}\label{sec:conventions}
+
+\begin{theoremA}
+Let $g$ be a smooth Riemannian metric on $S^3$ such that no connected closed
+embedded minimal sphere or torus in $(S^3,g)$ has a nontrivial normal Jacobi
+field. Then there are at least nine geometrically distinct smooth closed
+connected embedded minimal tori in $(S^3,g)$, with Morse indices, in order,
+\[
+ 5,6,6,7,7,7,8,8,9.
+\]
+\end{theoremA}
+
+In particular the hypothesis holds for every bumpy metric. We count images,
+including knotted tori. Fix an orientation of $S^3$. Every connected closed
+embedded surface separates and is two-sided. For a minimal surface $S$ with
+unit normal $\nu$ and second fundamental form $A_S$ put
+\begin{equation}\label{eq:jacobi}
+ J=-\Delta-|A_S|^2-\operatorname{Ric}(\nu,\nu),\qquad
+ \mathcal Q_S(w,w)=\int_S wJw\,dA,\qquad \Delta=\operatorname{div}\nabla .
+\end{equation}
+The index is the negative index of $\mathcal Q_S$. Stability means
+$\mathcal Q_S\ge0$, strict stability means $\lambda_1(J)>0$, and
+nondegeneracy means $\ker J=0$.
+
+Metrics and their convergence are smooth. Write $|S|$ for the multiplicity-one
+varifold of the regular part, $\|V\|$ and $m(V)$ for weight and mass, and
+$\Area_g(S)=m_g(|S|)$. We omit a fixed metric. Varifold convergence is weak
+convergence on the unoriented plane bundle, identified by the identity when
+the metric changes. Unnamed positive constants $c,C$ may change and depend
+only on the fixed geometric data, charts and indicated bounds. Parameter
+homology and cohomology have coefficients in $\FF$; handle homology and
+linking are integral.
+
+We use the following conventions of \cite[\S1 and \S4.1]{FT}.
+A \emph{marked family} $F$ on a finite polyhedron has continuous full area,
+closed incidence, uniformly bounded mark counts at positive members and smooth
+one-sheet convergence on compact sets off the marks of each positive limit.
+Positive members are \emph{punctate surfaces}, closed of finite area, smooth,
+embedded and orientable off the finitely many marks. Their genus, the supremum
+of total genera of compact smooth subsurfaces there, is at most one. \emph{Null members}
+may be arbitrary compact sets of zero two-area, of genus zero. The
+\emph{finite null convention} requires a common finite cardinality bound.
+
+For positive $S$ the two \emph{colors} are the complementary regions, possibly
+disconnected, each bounded by the nonisolated part of $S$. They give the
+unordered pair $[E]$ of a region and its complement modulo null sets. At
+null members take the empty and full regions.
+We require locally volume-continuous choices also at nulls. Their double cover
+defines the \emph{filling class} $\lambda$. The \emph{pair} $p(S)=(|S|,[E])$
+has distance $d+\mathfrak c$, where $d$ is bounded Lipschitz distance on
+varifolds and $\mathfrak c$ is volume of symmetric difference minimized over
+the choices. Either color bounds the mod-two cycle of $S$, with perimeter
+varifold $|S|$; thus $\mathfrak c$ bounds flat distance \cite[\S4.1]{FT}.
+
+The \emph{genus component} $\G(S)$ is the closure of the unique component of
+positive genus off the marks, or the empty set if there is none. Its
+\emph{area charge} is
+\begin{equation}\label{eq:charge}
+ k_g(S)=\Area_g(\G(S)).
+\end{equation}
+Additional regular marks do not affect it. Closures of unions of regular
+components are punctate subsets when positive. A closed punctate subset
+consists of whole sheets off the combined marks \cite[Setting~5.2]{FT}.
+A \emph{selection} $Q(x)\subset F(x)$ is such a subset at each parameter,
+allowing finite nulls and the empty set, with uniformly bounded marks.
+\emph{Local upper surfaces} are punctate subsets $E_{z_0}(y)\subset F(y)$
+near each $z_0$, containing $Q(y)$ and equal to it at $z_0$; we specify
+varifold or pair continuity \cite[Setting~5.2]{FT}. The selection need not
+be continuous.
+
+An \emph{allowed operation} acts by smooth ambient maps joined to the identity
+through maps depending continuously in the smooth topology. Each is a
+diffeomorphism off the preimage of a uniformly finite exceptional set onto
+its complement, with zero two-Jacobian on that preimage. Finite compositions
+preserve marked families and transport the filling cover
+\cite[\S4.1, Images of marked families]{FT}. Local upper surfaces transport
+by set image \cite[paragraph following Setting~5.2]{FT}.
+
+We use \emph{labels} in the union of coordinate segments associated to strictly
+stable spheres \cite[Setting~10.1]{FT}. For an ordinary \emph{relative width}
+we minimize the supremum of selected mass by continuous families of ambient
+diffeomorphisms homotopic to the identity relative to a specified subpolyhedron,
+fixed there throughout \cite[Setting~6.3]{FT}. An \emph{ordinary target} is a
+sum of disjoint smooth connected closed embedded minimal surfaces of that mass
+with positive integral multiplicities, weighted genus at most one, and colors
+given by symmetric difference of sides of the odd components
+\cite[Lemma~6.2]{FT}.
+
+\section{Separation of the critical areas}\label{sec:metric}
+
+Let $A(g)$ denote the maximum full area of the quadratic family $\Phi$ of
+\cite[Lemma~4.2]{FT}. We separate area sums without changing the indices
+below a fixed cutoff.
+
+\begin{lemma}\label{lem:metric}
+Let $g_0$ satisfy Theorem~A's hypothesis. There are $b_0>A(g_0)$ and metrics
+$g$ arbitrarily close to $g_0$ with $A(g)<b_0$ such that the connected closed
+embedded minimal spheres and tori of area at most $b_0$ for $g$ are precisely
+the unique nearby graphs over the finite list for $g_0$. They are
+nondegenerate with unchanged indices. Different nonnegative integer
+coefficient vectors on the list giving sums at most $b_0$ for $g$ give
+different sums, without any disjointness condition.
+\end{lemma}
+\begin{proof}
+For metrics converging smoothly to $g_0$, these connected minimal images
+with genus at most one and any fixed area bound converge, after passing to
+a subsequence, to a connected minimal image with positive integral weight
+and weighted genus at most one \cite[Lemma~6.2]{CL}.
+Higher weight would give a degenerate stable limit.
+At weight one convergence is single graphical in $C^3$ everywhere, preserving
+genus.
+
+Use the unconstrained graph equation in \cite[proof of Lemma~3.1, Step~1]{FT}:
+on either closed two-sided surface the Jacobi derivative is invertible and
+the nearby branch is unique even among $C^1$-small minimal graphs. The forms
+in \eqref{eq:jacobi} converge in operator norm on $H^1$; in an equivalent
+norm the limiting form
+is the identity plus a compact operator and invertible. Its negative space
+and positive complement remain uniformly definite. Thus the index is constant.
+At $g_0$ compactness and uniqueness give finiteness through each bound and
+a positive lower area bound. Choose $b_0>A(g_0)$ missing all these areas.
+The same compactness excludes extra images through $b_0$ at nearby metrics:
+a limit cannot lie at the cutoff and would have to be on its unique branch.
+
+By unique continuation \cite[proof of Lemma~3.1, Step~2]{FT} each image has
+a disk off all the others. Take smooth nonnegative functions $\chi_i$ of
+positive integral on the respective images, supported in disjoint neighborhoods
+of these disks missing the other images. For $(1+\sum_i t_i\chi_i)g_0$ the
+derivative of the area vector at zero is diagonal with entries $\int\chi_i\,dA$
+by stationarity and surface dimension two. The uniform lower bound for nearby
+areas bounds all coefficients in advance. Apply the inverse function theorem
+and avoid the finitely many proper hyperplanes of equality. Continuity of
+$A$ gives the required strict inequality.
+\end{proof}
+
+\begin{setting}\label{set:metric}
+Fix $g_0,b_0,g$ as in Lemma~\ref{lem:metric}. The \emph{low list} consists of
+the indicated images for $g$ through $b_0$.
+\end{setting}
+
+\section{The linking form and the frame cover}\label{sec:frames}
+
+A \emph{ribbon} is a compact smooth once-holed torus in the regular part
+with a slightly larger such neighborhood. A \emph{completion} is a smooth
+embedded torus containing the ribbon and agreeing across its boundary on a
+collar. A smooth torus is of \emph{standard type} if ambiently isotopic to a
+product torus in the unit three-sphere. A genus-one marked member is of
+standard type if a completion of one of its ribbons is standard.
+
+We first determine the type from a single ribbon.
+\begin{lemma}\label{lem:type}
+For a marked member of genus one, completions exist and are ambiently
+isotopic, independently of the ribbon. The type is locally constant on the
+genus-one locus of a marked family and is preserved by allowed operations
+wherever genus survives.
+\end{lemma}
+\begin{proof}
+Join finitely many ribbons by compact paths in the regular genus component.
+Truncate at small disjoint regular spheres about the marks missing this compact
+set. Cap the component containing it inside the balls by pushing in nested
+disks, innermost least deeply, and rounding to match collars. This completes
+all the ribbons on one torus.
+
+For two completions of one ribbon, shrink it slightly and remove the interior
+of a thin rounded regular neighborhood. The remaining proper disks have common
+boundary and collar. The exterior is irreducible by the smooth Alexander
+theorem: an interior sphere bounds a ball on the side missing the connected
+neighborhood. Separate the disks just inside their common boundary and make
+their interiors transverse. An innermost circle on the first cuts off a disk
+missing the second in its interior. With the corresponding subdisk of the
+second it bounds a ball after rounding; the remaining annulus of the second
+lies outside, as it reaches the boundary. Move the subdisk across the ball
+just past the first disk, removing that circle and any intersections on the
+subdisk. The first disk need not be fixed by the ambient extension. Finally
+the disks with separated interiors cobound a ball, giving isotopy relative
+to a smaller collar. These moves sweep between hemispheres in ball coordinates
+after straightening the rim by planar Schoenflies. Isotopies of compact patches
+extend by extending velocities with cutoffs. A single ribbon continues on
+nearby sheets, proving local constancy.
+
+Choose a spine of an output ribbon avoiding the exceptional values and old
+mark images. A small ribbon about it lifts by
+\cite[proof of Lemma~4.1, Step~2]{FT}. Join the
+omitted points by an embedded tree missing the ribbon, detouring paths around
+its edge. A small regular neighborhood of the tree is a ball by successively
+adding end edges; its closed complement is a ball by Alexander's theorem.
+The inverse embeds the latter ball preserving orientation, by degree one and
+uniqueness of the inverse. Two such embeddings are isotopic on a slightly
+smaller ball: shrink in the domain, interpolate in charts to the differential
+after rescaling (the error tends to zero in $C^1$), and join centers and
+oriented frames. Extend the isotopy on a smaller ball containing the ribbon.
+Thus lifting preserves its type, also under composition.
+\end{proof}
+
+For a genus-one member let $\HH$ be the integral first homology off the marks
+modulo the intersection radical. A ribbon basis identifies this rank-two local
+system with the homology of a completion \cite[Lemma~4.1 and proof, Step~1]{FT}.
+Define the \emph{linking form} $\mathfrak q$ by linking a class on the completion
+with its small normal translate, the diagonal of the opposite-side pairing
+in \cite[proof of Lemma~4.1, Step~3]{FT}. The two normals give the same integer by
+translating the pair and using symmetry. Representatives on a ribbon and their
+translates suffice. In a common truncation the kernel of capping is generated
+by boundary circles and an intersecting pair on either ribbon gives an integral
+basis after capping. The common completion therefore gives the same quadratic
+form for either choice. It is locally constant in transported bases and preserved
+by the ball isotopy in Lemma~\ref{lem:type}.
+
+On a standard torus $\mathfrak q(x,y)=xy$ in suitably signed circle coordinates.
+The diagonal linkings vanish; of the two cross terms one vanishes by a
+meridian disk and the other is the linking of the opposite core circles, of
+absolute value one. The integral isometries permute the two primitive null
+lines, with signs of product one. Thus their group is
+\begin{equation}\label{eq:group}
+ G_4=\{I,-I,J_0,-J_0\},\qquad J_0(x,y)=(y,x).
+\end{equation}
+By Lemma~\ref{lem:type}, standard type is independent of the ribbon and its
+completion. For a family whose genus-one members are of standard type, the
+isometries from this model to $(\HH,\mathfrak q)$ form the principal $G_4$-cover called the
+\emph{frame cover} on the genus-one locus.
+
+An ordered frame orients the genus component by positive intersection and
+hence chooses a normal. Take the full color on that side at a regular patch.
+The choice is locally constant along the connected regular component, continues
+in the filling cover and commutes with inverse transport on surviving handles
+by \cite[\S4.1, Images of marked families]{FT}. Detached spheres do not require
+separate choices.
+
+\section{Nine characteristic numbers}\label{sec:numbers}
+
+\subsection{Tests and starting families}\label{sub:tests}
+For $0\le j\le4$ put $n=5+j$ and $I_j=\{(r,s):r+s=j,\ 0\le r,s\le2\}$
+with integral exponents. A \emph{test of degree $n$} consists of a finite
+polyhedron $K$ of dimension at most $n$, a simplicial $n$-cycle $b$ on it,
+a marked family $F$ of standard type wherever genus is present, and a principal
+$G_4$-cover on all of $K$ identified with the frame cover on that locus.
+The extension and the identification are data. Fix an isomorphism
+$G_4\to\{\pm1\}^2$ as specified below and write $\alpha,\beta$ for the
+classes of the two characters.
+The \emph{characteristic numbers} in this degree form the vector $z$ with
+\begin{equation}\label{eq:numbers}
+ z_{rs}=\langle\lambda^5\alpha^r\beta^s,b\rangle,\qquad (r,s)\in I_j.
+\end{equation}
+Allowed operations keep the whole cover, using the inverse on surviving
+handles, and transport the filling cover even at planar members. Hence they
+preserve \eqref{eq:numbers}. Disjoint union adds vectors.
+
+We use ordered simplices. For each double cover choose vertex lifts and
+record the discrepancy of transport on edges. This gives a cocycle by lifting
+on triangles, changed by a coboundary under new choices. Cup products use
+successive edges. The evaluations are unchanged under reordering or subdivision:
+the two singular chains are homologous by the simplexwise cone homotopy,
+coning the difference plus the already prescribed homotopies on faces.
+
+The two plane signs of the quadratic family fix the characters simultaneously
+in all degrees.
+\begin{lemma}\label{lem:start}
+For any smooth metric $g$ on $S^3$, every vector in $\FF^{I_j}$, $0\le j\le4$,
+is realized by a test of degree $5+j$ with full area at most $A(g)$.
+\end{lemma}
+\begin{proof}
+Restrict the $\RP^5$-bundle of \cite[proof of Lemma~4.2, Steps~1--3]{FT}
+to $\RP^r\times\RP^s$ in the two plane factors and take its fundamental
+cycle. The positive-genus members are exactly the regular ray tori for which
+the ray origin is inside the unit ball. Moving that origin linearly to zero
+keeps the positive intersection distance smooth on every ray. Then equalize
+the two radii. This proves standard type and continues the circle basis.
+
+In the notation of that proof, the signs of the self-dual and anti-self-dual
+unit vectors $\xi,\zeta$ act as follows. Simultaneous reversal reverses both
+circles, while changing just the second sign exchanges them, since Hodge star
+exchanges the two oriented planes. The polynomial sign does not affect the
+basis. By the deformation to the product and connectedness of the oriented
+plane data the sign of the cross coefficient is constant. If necessary reverse
+one generator once and for all, conjugating exchange to negative exchange.
+In either case the plane-sign group maps isomorphically to $G_4$ in
+\eqref{eq:group}. Take as
+characters the two coordinates of its inverse. The plane-sign cover over the
+entire bundle now supplies the extension, with $\alpha,\beta$ the two pulled-back
+base generators.
+
+Use \cite[proof of Lemma~4.2, Step~5]{FT} with the two coordinate subspheres:
+the equivariant product subdivision restricts, and the corresponding powers
+of the hyperplane classes cut out a fiber, also for a point factor. There
+the filling cover is the polynomial sign cover $S^5\to\RP^5$, so the fifth
+power has number one. Every other monomial in \eqref{eq:numbers} exceeds
+one of the base dimensions. This gives each coordinate vector; use disjoint
+unions for sums and the zero cycle for zero.
+\end{proof}
+
+\subsection{The filtration}\label{sub:filtration}
+For a nonzero vector let $L(z)$ be the infimum over its tests of
+$\sup_K k_g(F)$. We need a lower bound independent of the test domain.
+
+\begin{lemma}\label{lem:positive}
+For every smooth $g$ and every nonzero test vector, $0<L(z)\le A(g)$.
+\end{lemma}
+\begin{proof}
+Realize all domains as subpolyhedra of the same cube $[0,1]^{19}$ by general
+affine position of the vertices in its interior: two simplices use at most
+twenty vertices. Cut by hyperplanes defining the affine hulls and facet
+inequalities and subdivide the resulting cells barycentrically. This applies
+anew after disjoint union or gluing.
+
+Work first in the unit round metric. If the supremum in \eqref{eq:charge}
+is below the uniform threshold of \cite[Lemma~5.5]{FT}, let $C\ge1$ bound
+the two-Jacobians there. Choose $4\pi<c<A_\circ$ of \cite[Lemma~7.2]{FT}
+and $\eps<c/(1+C)$. Enclose the full areas at least $\eps$ in the relative
+interior of a closed subpolyhedron of positive full area. Apply
+\cite[Lemma~5.5]{FT} there, with no nulls, and extend the path by a neighborhood
+retraction and time cutoff as in \cite[\S10.1, before Setting~10.1]{FT}:
+normalize the barycentric coordinates on the full subcomplex after subdivision.
+The members there become planar and elsewhere the full area stays below
+$C\eps$. If the high set is empty no operation is needed. This contradicts
+\cite[Lemma~7.2]{FT} since $\lambda^5\ne0$ and the colors continue locally in
+volume even at nulls. Uniform comparison of metrics transfers the lower bound;
+Lemma~\ref{lem:start} gives the upper bound.
+\end{proof}
+
+\begin{setting}\label{set:labels}
+In Setting~\ref{set:metric} take for the strictly stable spheres $B_i$ of the
+low list the tubes and functions $0\le f_i\le1$ of \cite[Setting~10.1 and
+proof of Lemma~10.2, Step~1]{FT}. They vanish near the central leaf, increase
+weakly outwards and equal one outside a smaller tube. Let $P_{\radT}$ be the
+union of the nonnegative coordinate segments of length $\radT>0$ indexed by
+these spheres, including the origin even for the empty list. For $\varpi>0$
+and a continuous label $\ell:K\to P_{\radT}$ use
+\begin{equation}\label{eq:cost}
+ \mathsf I_i(V)=\int f_i\,d\|V\|,\qquad
+ A(\ell,V)=m(V)+\sum_i\ell_i(\mathsf I_i(V)-\varpi).
+\end{equation}
+Let $W_{\radT}(z)$ be the infimum over tests for $z$ and labels of the supremum
+of \eqref{eq:cost} on $V=|\G(F)|$. The \emph{filtration} in degree $n$ at
+level $l$ consists of zero and the vectors realizable with supremum strictly
+below $l$. This is a subspace by disjoint union.
+\end{setting}
+
+\section{Localization at one torus}\label{sec:local}
+
+We first choose the same cost for all vectors, retaining a fixed selection
+for each.
+\begin{lemma}\label{lem:stabilize}
+In Setting~\ref{set:labels}, for sufficiently small common $\varpi$ the widths
+of all nonzero vectors stabilize as $\radT$ increases at values
+$0<W(z)\le L(z)$. Each is an ordinary sum with a representation other than
+a pure multiple of a listed strictly stable sphere. At a common sufficiently
+large radius avoiding $W(z)=m\Area(B_i)-\radT\varpi$ for positive integers $m$,
+each vector has a test with a fixed selection containing the genus component,
+with continuous local upper pairs, whose infimum over diffeomorphisms joined
+to the identity and labels is $W(z)$. Given any varifold tolerance there is
+$\delta_0>0$ such that for every $\epsilon_0>0$ one can choose diffeomorphisms
+and labels with selected supremum cost at most $W(z)+\epsilon_0$ so that
+every parameter of selected cost at least $W(z)-\delta_0$ is interior to
+the zero-label set and its selected varifold is within the tolerance of
+an ordinary target other than a pure multiple of a listed strictly stable sphere.
+\end{lemma}
+\begin{proof}
+Use \cite[proof of Lemma~10.2]{FT} with tests for a fixed vector in place of
+restrictions detecting one cup product. Step~1 uses only the metric, low list
+and collar tests. In Step~2 prepare a single test by \cite[Lemmas~5.1 and
+5.3]{FT}, using the continuous integrand $1+\sum\ell_i f_i$ and subtracting
+$\varpi\sum\ell_i$ at the parameter. Fix $\radT$ first and divide the ordinary
+area allowances by $1+\radT$. For arbitrary nulls prepare on a positive-area
+subpolyhedron enclosing the large full areas, extending as in
+Lemma~\ref{lem:positive}. Use the prepared selection on an open neighborhood
+of those large areas inside the subpolyhedron, elsewhere the full image,
+empty at nulls. The full pair gives an exact upper pair at exterior centers
+including the frontier. Choose the small full-area threshold with the
+Jacobian bound and $1+\radT$ fixed.
+
+In the separate lower-bound argument of Step~2 use Lemma~\ref{lem:positive}
+and the fixed cube. The two walls and large ball collapses operate only on
+a positive-full-area subpolyhedron; their Jacobian bounds for extension over
+small full areas are independent of the radius. All operations preserve the
+vector, so the same contradiction gives positivity independent of $\radT$.
+
+Steps~3--5 concern one prepared selection. The label change and tightening
+of upper averages, the annular tests on actual images and the open charts
+of zero label use no cohomology of the domain. Only this selection needs a
+fixed mark bound. The parameter grid has the fixed dimension bound above.
+Step~5 gives the interior assertion, with the interval fixed before the excess.
+
+In Step~6 the full image is still a test for $z$, and its genus component
+lies in the transported selection. Inclusion increases \eqref{eq:cost} at
+fixed label by at least the ordinary mass difference. Thus $W_{\radT}(z)$
+bounds every prepared infimum from below, and Step~2 approximates it from
+above. Since $W_{\radT}(z)\le L(z)\le A(g)<b_0$, the same finite list of
+ordinary values and shifted multiples at fixed radius gives equality with
+one prepared infimum. Truncation gives continuity in the radius with Lipschitz
+bound $\varpi$. If the positive limit were never attained, eventually only
+shifted multiples could occur, so $W_{\radT}(z)+\radT\varpi$ would be continuous
+with discrete values and hence constant, a contradiction. Take $\varpi$ small
+for the finitely many vectors, then one radius beyond all stabilization
+thresholds avoiding the countable exceptions.
+\end{proof}
+
+The comparison with a relative problem now singles out one image.
+\begin{lemma}\label{lem:local}
+In Setting~\ref{set:labels} with the common choices of Lemma~\ref{lem:stabilize},
+let $z\ne0$ and $W=W(z)$. Its unique representation is a single torus $T$
+of weight one. There is a fixed test and selection as in that lemma with a
+closed subpolyhedron $Y\subset K$ of positive full area and zero labels,
+and $\delta>0$ such that outside $\operatorname{int}_K Y$ the selected cost
+is at most $W-\delta$. On $Y$, for each $\rho>0$ there exists
+$0<\eta<\min(\delta/2,W/2)$ such that with arbitrarily small excess above
+$W$ in selected supremum the selected pairs of mass at least $W-\eta$ lie
+within $\rho$ of $p(T)$. These last competitors are obtained by relative
+diffeomorphisms on $Y$.
+\end{lemma}
+\begin{proof}
+As in \cite[proof of Lemma~10.3, Steps~1--3]{FT}, choose $W+\gamma<b_0$
+with $\gamma>0$ and no ordinary sum in $(W,W+\gamma)$. Use
+Lemma~\ref{lem:stabilize} with excess less than $\gamma$. The selected cost
+is upper semicontinuous by the exact continuous upper pairs. For sufficiently
+small $\delta>0$ enclose the compact set of cost at least $W-\delta$ in the
+relative interior of a closed subpolyhedron $Y$ inside the open region of
+zero labels and positive full area. Put $Z=Y\setminus\operatorname{int}_K Y$.
+
+Let $w_Y$ be the ordinary relative width of this selection on $(Y,Z)$.
+Extension by the identity preserves the whole test and its vector. Comparison
+with the full genus component and then with the identity gives
+\begin{equation}\label{eq:comparison}
+ W\le\max\{w_Y,W-\delta\},\qquad w_Y<W+\gamma .
+\end{equation}
+The selection has genus at most one by inclusion, bounded marks, finite nulls
+and continuous upper pairs in the full family. The strict boundary gap
+from \eqref{eq:comparison} permits
+\cite[Lemma~6.4]{FT}; the ordinary sum at $w_Y$ forces $w_Y=W$. Separately,
+no relative sequence of allowed operations can reduce the terminal supremum
+of \eqref{eq:charge} on $Y$ below $W$, by the same extension keeping labels.
+Collapses need not compete for $w_Y$.
+
+If all targets were disconnected, their finite set and the positive full
+family with this containing selection satisfy \cite[Lemma~8.4]{FT}, giving
+the impossible relative reduction. A connected spherical target of weight
+$m$ forces every representation to be the same multiple by separation, even
+for intersecting images. By Lemma~\ref{lem:stabilize} the sphere is not
+strictly stable, hence is unstable by nondegeneracy. For $m\ge2$ the strict
+gap and uniqueness among all representations allow \cite[Lemma~7.1]{FT},
+which gives stability. For $m=1$ the unique target is a nondegenerate simple
+sphere with its unordered sides. With genus bound one \cite[Lemma~9.2]{FT}
+again gives a relative reduction. These alternatives concern the same fixed
+selection. The weighted genus bound and separation now give the assertion
+about $T$. Apply \cite[Lemma~6.4]{FT} again to this fixed relative problem,
+first obtaining the interval, then allowing arbitrary small excess. Transport
+the full family simultaneously and extend by the identity.
+\end{proof}
+
+\section{A grid in a torus neighborhood}\label{sec:grid}
+
+\subsection{The genus component and two walls}\label{sub:walls}
+Closeness of a punctate subset to one torus controls the whole genus
+component, without a common bound on the mark counts of different families.
+
+\begin{lemma}\label{lem:loss}
+Let $T$ be a smooth embedded torus in a Riemannian three-sphere. If the pairs
+of closed punctate subsets $E\subset S$ of marked members of genus at most
+one tend to $p(T)$, then eventually $E$ and $S$ have genus one and
+$\G(E)=\G(S)$. The pairs of every intermediate punctate subset between
+$\G(S)$ and $E$, including the genus component itself, tend to $p(T)$.
+\end{lemma}
+\begin{proof}
+Apply \cite[Lemma~4.1]{FT} on a point to $E$. The component assertion follows
+by deleting the combined marks. Split $E$ into the genus component and the
+closure of the remaining regular sheets, ignoring isolated points. Their
+measures add and their colors add by symmetric difference up to interchange,
+by crossing parity.
+
+On either connected side of $T$, a subsequence of the color indicators for
+each part tends in $L^1$ to a constant bit. Indeed on relatively compact
+boxes the perimeters tend to zero by domination. Apply the Poincar\'e
+inequality for functions of bounded variation, use overlapping boxes in a
+countable exhaustion and then let the volume of a tube about $T$ tend to zero.
+Exactly one part has opposite bits on the two sides. Its lower limiting area
+is at least $\Area(T)$ by lower semicontinuity of perimeter, so it takes all
+the mass and its varifold tends to $|T|$ by domination. It cannot be the
+planar part by \cite[Lemma~4.1]{FT} on a point. For intermediate subsets use
+the nested color estimate of \cite[proof of Lemma~6.4, Step~1]{FT}.
+\end{proof}
+
+\begin{setting}\label{set:tube}
+Let $T$ be a smooth embedded torus, not assumed standard, in a smooth
+Riemannian three-sphere. Fix an open normal slab $U=T\times(-a,a)$ with
+height $q$, and put $U_h=\{|q|\le h\}$ in this slab for $0<h<a$. Let $F$
+be a positive marked family of standard type wherever genus occurs on a
+nonempty finite polyhedron of dimension at most nine. Let $Q$ be a selection
+containing $\G(F)$ with punctate local upper surfaces, allowing finite sets,
+satisfying at each center $z_0$
+\begin{equation}\label{eq:upper}
+ Q(y)\subset E_{z_0}(y)\subset F(y),\quad E_{z_0}(z_0)=Q(z_0),\quad
+ |E_{z_0}(y)|\longrightarrow |Q(z_0)|\quad(y\to z_0).
+\end{equation}
+\end{setting}
+
+Two collar operations confine the genus component, not necessarily the
+selection.
+\begin{lemma}\label{lem:walls}
+In Setting~\ref{set:tube} suppose the local upper varifolds are continuous.
+For $p(Q)$ sufficiently close to $p(T)$ throughout, allowed operations give
+$\G(F_1)\subset U_{a/2}$ at the terminal time. The images of the selection
+and upper fields satisfy \eqref{eq:upper}, also on restriction to a
+subpolyhedron. Throughout the path the selected and genus component pairs
+are uniformly as close to $p(T)$ as desired by making the initial tolerance
+small enough, and the frame cover transports isomorphically.
+\end{lemma}
+\begin{proof}
+Fix disjoint closed product collars on opposite sides strictly inside
+$U_{a/2}$ away from $T$. Apply \cite[Lemma~5.4]{FT} on each successively,
+with both parameter sets the whole domain. The finite null condition holds
+initially by positivity. Take twice a positive upper bound tending to zero
+for the selected areas in the collars, possible by weak closeness. By
+\cite[proof of Lemma~5.4, Steps~4--5]{FT} the maps preserve height, leave
+the other collar unchanged, and preserve the hypotheses for the second
+operation. In particular the three set images retain the inclusions and
+center equality in \eqref{eq:upper}; plane tests pull back with the
+two-Jacobian, extending by zero at rank loss. The same fields restrict.
+
+The selected surface is unchanged outside the collars and gains at most
+a fixed multiple of the allowance inside. Its colors on fixed bands on
+either side near $T$ are unchanged up to common interchange by inverse
+transport. The box argument in Lemma~\ref{lem:loss} gives color convergence,
+and that lemma gives the assertion for the genus component. Thus no handle
+is lost. Each terminal collar has a level with finite selected trace.
+Removing the traces leaves the regular genus component connected. It has
+mass near $T$, hence lies between the levels, with closure there. No continuous
+choice of levels is needed.
+\end{proof}
+
+\subsection{The grid lemma}\label{sub:grid}
+We construct a homotopy with prescribed support for the genus component but
+without an area bound.
+
+\begin{lemma}\label{lem:grid}
+In Setting~\ref{set:tube} suppose $\G(F(y))\subset U_{a/2}$ and $p(Q(y))$
+is sufficiently close to $p(T)$ for every $y$. Then $T$ is standard and
+there is a marked homotopy from $F$ to the constant family $T$, with one
+standard handle and genus component in $U$ throughout. Projection to $T$
+induces an integral isomorphism on $\HH$ throughout and identifies the frame
+cover and its associated filling choices with those at $T$.
+\end{lemma}
+\begin{proof}
+\noindent\textit{Step 1. The full first trace.}
+Use period-one coordinates $u,v$ on $T$ and the product metric
+$du^2+dv^2+dq^2$ in $U$. Fix $0<\tau<1/40$ and $0<\delta_*<\tau/16$.
+The product area of $Q(y)$ in $U_{7a/8}$ is at most $1+\delta_*$ for
+sufficiently small tolerance: test the plane area ratio times a continuous
+cutoff in $U$ equal to one on that slab. Its integral on $T$ is one.
+By Lemma~\ref{lem:loss} the genus component has opposite colors on the
+connected bands $a/2<\pm q<a$, by comparison on fixed smaller bands. Thus
+almost every vertical fiber across $U_h$, $a/2<h<7a/8$, meets the genus
+component an odd number of times. A transverse fiber avoiding projected
+marks has compact discrete intersection and each crossing changes color.
+
+At $z_0$ choose $5a/8<h<7a/8$ so the two edges $q=\pm h$ avoid marks
+and are regular on $F(z_0),Q(z_0)$. Almost every $u$ gives transverse cuts
+on both surfaces and both edge traces, missing all marks. These are finite
+unions of compact smooth arcs and circles. Put
+\begin{equation}\label{eq:variation}
+ L_{z_0}(u')=\int_{Q(z_0)\cap U_h\cap\{u=u'\}}|dv|,\qquad
+ \int_0^1 L_{z_0}(u')\,du'=\int_{Q(z_0)\cap U_h}|du\wedge dv|\le1+\delta_*.
+\end{equation}
+This counts variation on every piece. Both integrals count inverse points
+with multiplicity by the area formula. Sard's theorem on countably many
+charts, also on the edge curves, and Fubini give the asserted regularity
+and $L_{z_0}\ge1$ almost everywhere. The same holds with $u,v$ exchanged.
+
+Choose a regular $u_*$ with odd genus component count for almost every $v$
+and $L_{z_0}(u_*)<1+\tau/4$; the variation condition excludes measure at
+most $4\delta_*/\tau$ by \eqref{eq:variation}. The genus component trace
+consists of interior circles. Their degrees in $v$ sum to one modulo two;
+each costs at least its absolute degree. Retain the unique essential circle,
+oriented with degree one.
+
+On a neighborhood of $(z_0,u_*)$ this circle continues in the genus component
+and the \emph{whole} genus component cut satisfies
+\begin{equation}\label{eq:whole}
+ \int_{\G(F(y))\cap\{u=u'\}}|dv|<1+\tau .
+\end{equation}
+Indeed, take slightly enlarged compact sheet patches about the full trace,
+extending beyond the two edges, off the limiting marks. On the reference
+patches the level coordinate is a submersion, also along the edges. Product
+charts, or the implicit function theorem followed by truncation at the
+transverse edge crossings, continue the finitely many pieces with endpoints
+in $C^1$ and hence with continuous variations at the center. Closed incidence
+excludes additional pieces: a limit point would belong to the original cut.
+Redundant marks on smooth graphs can be restored in taking these cuts.
+
+Each reference piece is entirely selected or entirely unselected by local
+equality off the marks. No continuation of an unselected piece can meet the
+nearby genus component. Otherwise pass to one piece along a sequence tending
+to the center. Its connected thickening remains connected upon deletion of
+finitely many regular points. Thus even one such intersection puts a fixed
+continued disk of the thickening in the genus component, also at an edge
+by using the enlargement. Choose the reference disk off the closed $Q(z_0)$.
+A nonnegative bump supported off $Q(z_0)$ and one about a smaller disk then
+has integrals on $|E_{z_0}(y)|$ bounded away from zero, contrary to
+\eqref{eq:upper}. Conversely the retained circle continues with a compact
+handle witness joined to it by a thickened path off the reference marks.
+The sum of the variations of the originally selected pieces tends to
+$L_{z_0}(u_*)$, proving \eqref{eq:whole} jointly in parameter and level.
+
+\medskip\noindent\textit{Step 2. The opposite levels.}
+Take a finite closed polyhedral cover subordinate to these neighborhoods
+with multiplicity at most ten. Use a triangulation with each closed vertex
+star in a chart, and the regions where a vertex coordinate is maximal,
+subdividing ties. Choose distinct levels $u_i$ in the available intervals,
+with retained circles $\gamma_i$ defined near the closed regions.
+At $y$ and for every region containing it let $n_i(v')$ count all points
+of $\G(F(y))$ over $(u_i,v')$. At regular values $n_i\ge1$ by $\gamma_i$,
+and $\int n_i<1+\tau$ by \eqref{eq:whole}. Exclude critical values,
+projected marks and $\{n_i\ge2\}$, the latter of measure at most $\tau$.
+This excludes crossings of discarded ovals as well.
+
+Choose a remaining $v_*$ regular for the full and selected cuts at $y$,
+with regular edges for a suitable $h$, the reversed parity almost everywhere
+and reversed variation less than $1+\tau/4$. The union excluded has measure
+at most $10\tau+4\delta_*/\tau<1/2$. The second cut has a unique essential
+circle $\sigma$ of degree one in $u$ after orientation. Each $\gamma_i$ must
+hit $v_*$ and $\sigma$ must hit $u_i$. Both hit the same singleton on the
+vertical fiber. Requiring regularity of $dv$ on the regular $u_i$ cut makes
+$du,dv$ independent there. Thus in the vertical annuli
+\begin{equation}\label{eq:cross}
+ \gamma_i\cap\{v=v_*\}=\gamma_i\cap\sigma
+       =\sigma\cap\{u=u_i\}=\{P_i\}.
+\end{equation}
+Projection on the genus component factors through $\HH$: the boundary
+circles of a sufficiently small regular truncation at the marks project into
+disks. The two loops project to the coordinate generators, so this map
+between free abelian groups of rank two is an integral isomorphism
+\cite[proof of Lemma~4.1, Step~1]{FT}. Their crossing gives a handle witness.
+
+Continue $\sigma$ as in Step~1. Both outer equalities in \eqref{eq:cross}
+persist on a neighborhood of $y$ and an interval about $v_*$. Outside small
+crossing arcs on the two compact curves the respective distances from the
+opposite levels are positive. On the arcs the derivatives have fixed strict
+sign and the ends straddle the levels. The two points coincide by uniqueness
+on the common graph patch, regardless of other sheets elsewhere on a nearby
+fiber. Shrink to exclude new first regions by finiteness and closedness.
+Repeat the closed-cover construction for the second direction, choosing
+distinct $v_j$ with circles $\sigma_j$. Triangulate compatibly with both covers.
+
+Each simplex has the two nonempty lists of regions containing it; on faces
+the lists can only grow. Its \emph{grid} consists of the designated circles
+on smooth patches, transverse to their respective vertical annuli, of degree
+one in the running coordinate, with \eqref{eq:cross} and transverse crossing
+for every unlike pair. Forgetting levels with both lists still nonempty
+preserves these properties. Each opposite level has a single preimage of
+positive sign by degree. In a lift the arc after each crossing enters the
+next complementary interval and cannot leave except at the next endpoint:
+it cannot meet the initial level again. For one opposite level use consecutive
+lifts. The arcs are therefore proper in the closed rectangles cut out in
+the annuli, also after forgetting levels. They need not be graphs.
+
+\medskip\noindent\textit{Step 3. Smooth dependence of the patches.}
+We make one preliminary marked homotopy on the entire parameter space.
+On a buffered compact patch off the reference marks, nearby sheets are smooth
+single graphs. For any fixed finite order shrink the neighborhood to bound
+one higher order. Compactness on smaller patches then gives continuity in
+the specified order at every nearby parameter: a subsequential limit agrees
+with that graph off its finite marks and hence everywhere. This gives $C^2$
+continuity from $C^3$ bounds, not one neighborhood for every order.
+
+For a graph height $w$ take its convolution $\tilde w$ at a fixed small
+spatial scale inside the buffer. With smooth spatial cutoff $\chi$ and
+continuous parameter cutoff $\omega$ supported in the chart and one on
+smaller boxes, replace the height by
+\[
+ w+t\omega\chi(\tilde w-w),\qquad 0\le t\le1.
+\]
+The new summand $t\omega\chi\tilde w$ is continuous in every spatial
+derivative; the old graph has smooth spatial coefficient. Carry its marks
+along. Convergence off limiting marks stays smooth, and the $C^2$ bound
+makes the change arbitrarily small in $C^1$. Pointwise these are normal
+translations with transverse cutoff, preserving the handle and type. We do
+not need continuity as a family of smooth ambient maps here.
+
+Cover the compact sets of chosen curves over their closed regions by finitely
+many such boxes, with intermediate open boxes still covering and compactly
+contained where both cutoffs are one. Use the current sheet in each successive
+box. Changes of graph coordinates use smooth projections and inverses with
+derivative bounded away from singularity. Thus $C^2$ continuity persists, as
+does continuity in all derivatives on already smoothed neighborhoods moving
+with the sheets. Take the successive scales small enough in total to retain
+the buffers, isolated sheets and intermediate cover and to stay in $U$ on
+the genus component.
+
+Use the continued cuts, not translated curves. On each compact overlap of
+unlike regions impose the strict derivative, straddling and complementary
+distance bounds from Step~2 on a finite cover by crossing charts. Small
+$C^1$ changes preserve these conditions and the common graph patch, hence
+both outer equalities in \eqref{eq:cross}. The resulting designated curves
+have neighborhoods varying in the smooth spatial topology. The projected
+loops stay homotopic. No variation estimate is needed after this step.
+
+\medskip\noindent\textit{Step 4. Straightening a fixed grid.}
+Consider any compact polyhedral family with fixed nonempty lists and such
+smoothly varying grid patches, with genus components in $U$. No closeness
+is needed. Near every crossing the sheet is a graph over a common small
+rectangle by compactness and transversality. Isolate it from the other sheets
+and exclude all other portions of the designated arcs over the small intervals
+on their lines, using \eqref{eq:cross}. Translate its height to zero on a
+smaller rectangle by a vertical flow, for time minus the graph height times
+a base cutoff. Use a field supported in the tube equal to $\partial_q$ on
+the height interval containing zero and the graph heights. This preserves
+both base coordinates and gives straight endpoint germs.
+
+Each intervening arc now joins the vertical edges of a height rectangle,
+agrees with the zero segment near them and misses the horizontal edges.
+Cut open even when the two end edges represent the same line. We construct
+continuous ambient straightenings identical near the rectangle boundary.
+
+For one arc map a narrow product strip of the straight segment to a strip
+of the arc, preserving transverse orientation and standard at the ends.
+The two remaining disks can be filled matching prescribed collars: round
+the corners in the prescribed charts, use planar Schoenflies and transfer
+the smooth structure to the topological disk by a homeomorphism matching
+the collar, extending the residual circle map radially. Apply
+\cite[Fact~6, pp.~10, 13--14]{Ha}. The resulting map is the identity near
+the boundary. Small normal graphs with transverse cutoffs give continuous
+local sections for nearby arcs.
+
+In the orientation-preserving rectangle diffeomorphism group equal to the
+identity near the boundary, every map of a sphere into the stabilizer of
+the segment extends over the ball. First interpolate the increasing
+restriction to the identity, extending the correction with transverse cutoff
+by convex interpolation of increasing maps. For the resulting compact family
+fixing the segment, write near it
+\[
+ (x,y)\longmapsto(x+b_1(x)y+O(y^2),\,a_1(x)y+O(y^2)),\qquad a_1(x)>0.
+\]
+Correct the derivative by a strip-supported flow. Join the identity linearly
+to the desired upper triangular inverse matrices with positive normal entry.
+For this path $M_t$, $\dot M_t M_t^{-1}$ has zero first column; apply it to
+$(0,y)$ with a strip cutoff to realize the jets while fixing the segment.
+Interpolate to the identity in a smaller strip using a cutoff at distance
+$\varrho$. The quadratic remainder gives $C^1$ error $O(\varrho)$ uniformly, so
+the resulting local diffeomorphisms are diffeomorphisms by degree one.
+Contract on the two half rectangles by \cite[Theorem~3.1, pp.~12--16]{LW}
+and glue along identity jets. The same theorem contracts the entire rectangle
+group.
+
+The smooth contraction there is continuous on these $C^\infty$ families,
+including time derivatives. Indeed from any convergent sequence take a
+subsequence converging faster than $2^{-m^2}$ in the first $m$ norms and
+interpolate to its limit by disjoint smooth time bumps at $2^{-m}$ of widths
+$2^{-m-3}$. This is a smooth parameter curve by the derivative bounds;
+$C^1$ closeness preserves diffeomorphisms and each map is individually the
+identity near the boundary. Smoothness on such curves together with the
+contraction time gives sequential continuity in every norm, using a constant-end
+reparametrization at endpoints. Extension by identity across an edge is
+continuous in every norm by equality of jets, even for varying collar size.
+
+Subdivide so each simplex has a local section. Extend choices of maps taking
+the segment to the arc over skeleta: relative to a local section the prescribed
+boundary values lie in the stabilizer. Invert the resulting maps and join them
+to the identity by the whole rectangle contraction. Extend to space by
+multiplying the path time by a transverse base cutoff, one on the rectangle,
+supported in a narrow band disjoint from its parallels. Work one direction
+at a time. In the first direction these maps preserve $u$, fix the $v_j$
+annuli pointwise, and preserve each intervening open rectangle on its annulus.
+Thus neither outer intersection in \eqref{eq:cross} gains points; the same
+holds in the other direction. Boundary jets, including time derivatives,
+match also at identified edges. Transversality to the annuli persists.
+
+Along a straight edge the tangent plane intersects its vertical annulus in
+the horizontal edge direction, so projection has full rank. The local graphs
+there and at vertices agree on a uniform narrow neighborhood by compactness
+and isolation. Vertical translation as before, now zero on the grid, makes
+the family agree with $T$ in a fixed spatial neighborhood of the grid.
+
+\medskip\noindent\textit{Step 5. Collapsing the faces.}
+In each open face take a smooth closed disk leaving only a narrow collar,
+with its boundary and a surrounding ring in the agreement region. Use disjoint
+slightly larger disk charts with disk radius one. Leaving height fixed,
+multiply the planar coordinates $\mathbf x$ by
+\[
+ 1-t\chi(q)(1-\psi(|\mathbf x|^2)),\qquad 0\le t\le1,
+\]
+where $\psi$ is smooth nondecreasing, zero through one, positive beyond one
+and one before the chart boundary, and $0\le\chi\le1$ is smooth, supported
+inside the height interval, equal to one just at zero. The radial derivative
+is positive off the terminal exceptional disk and the rank there is at most
+one. This is an allowed operation fixing a neighborhood of the grid with
+preimage of $T$ equal to $T$. At the end every point of $T$ except the
+collapse points comes from the agreement region outside the disks. The full
+member contains $T$ and agrees with it locally off those points. All other
+regular sheets are planar and can touch $T$ only there. The fixed grid and
+lifting keep the handle in $U$. By Lemma~\ref{lem:type}, $T$ is standard
+already by this construction at one parameter.
+
+\medskip\noindent\textit{Step 6. Removing the planar parts.}
+Keep $T$ fixed. Take the part strictly on each side, adjoining the fixed
+collapse points. These families have closed incidence and smooth convergence
+off the old marks and the added points, since no extra sheet approaches a
+regular patch of agreement. Area converges: the area omitted near limiting
+marks and collapse points is locally uniformly small by full weak convergence
+and absence of atoms. Null parts have cardinality bounded by the mark and
+collapse counts. Move the parts into the interiors of their respective closed
+solid tori by collar embeddings starting at the identity. At splitting mark
+the contact points. The separate incidences and smooth convergence, with
+additivity of area, give a marked homotopy of the union. All further planar
+operations stay a positive distance from $T$.
+
+Use coordinates $(\theta,\mathbf x)\in\R/\Z\times D^2$ in either solid torus.
+Locally in parameters take a transverse meridian avoiding the limiting marks
+by Sard's theorem, missing the member if finite. In a small closed band the
+traces are a fixed finite number of moving disjoint circles, possibly none:
+use the submersion charts at the central trace, compactness and closed
+incidence to exclude other sheets. Take finitely many such parameter charts
+with smaller closed sets covering the domain, perturb the levels to be
+distinct and shrink the bands to be disjoint. Keep buffers on the supports
+of the parameter cutoffs. Before cutting, apply Step~3 on the finitely many
+buffered trace patches if necessary, preserving transversality and exclusion
+of extra pieces on smaller bands. In each smaller band identify the circles
+with products of reference circles by disk coordinate changes depending
+continuously on the parameter and smoothly on height, extending small normal
+shifts by cutoffs and leaving the ends unchanged.
+
+Cut the cylinders from innermost to outermost in the meridian disk, each time
+in a smaller central band cleared of earlier cylinders and caps. The disk
+bounded by the next circle then has clear interior. Take smooth polar disk
+coordinates with that circle at radius one and room outside. Replace the
+cylinder by $r_0^2=f(s_0)$ with $s_0$ the rescaled band coordinate. Interpolate
+from $f=1$ to a smooth even profile equal to $s_0^2$ near zero, positive
+elsewhere, nondecreasing for $s_0>0$ and one near the ends. Subtract a small
+increasing-in-time constant times a smooth even cutoff equal to one near
+zero, nonincreasing for $s_0>0$ and supported where the profile is $s_0^2$.
+There are no points for negative right side. Mark the cone vertex at pinching;
+afterwards simple roots give smooth caps and an empty middle band. In
+$|s_0|,r_0<\eps$ the monotone generating curves have length at most $2\eps$
+on either half, giving area $O(\eps^2)$ also in the fixed smooth charts.
+Elsewhere convergence is smooth. Punctured pieces at the pinch embed in
+the old pieces and capping creates no handle by the intersection pairing.
+
+In each band run the finite path up to a continuous cutoff time, one on
+the smaller closed parameter set and supported in its chart. The bands are
+disjoint, old marks outside are unchanged and mark counts remain bounded.
+Each member now misses an open band, also locally in parameters after shrinking
+by closed incidence. Take a finite subordinate partition of unity and use it
+to average smooth nonnegative circle bumps of integral one, each positive
+on one interval inside the corresponding missing band. The resulting density
+$p_y$ vanishes at every angle of that member. With degree-one lift
+$l_y(\theta)=\int_0^\theta p_y$ use
+\[
+ (\theta,\mathbf x)\longmapsto
+ ((1-t)\theta+t l_y(\theta),(1-t)\mathbf x).
+\]
+These maps are embeddings for $t<1$. At one the primitive is constant on the
+finitely many complementary intervals of the active bumps, giving uniformly
+finitely many points. Derivatives on the sheets tend uniformly to zero;
+area is continuous and incidence closed by compactness. Mark the isolated
+points in the full family, then omit them for positive further time. Closed
+incidence and smooth convergence off limiting marks persist. End with a
+constant interval at $T$, retaining the straight grid. In Steps~5 and 6
+\eqref{eq:cross} concerns only the designated circles, which stay fixed.
+
+\medskip\noindent\textit{Step 7. Extension over prisms.}
+Use the already smoothed family on the bottom and $T$ with its coordinate
+grid on top. Fill the prisms over simplices in increasing dimension. On the
+boundary of each prism keep the two lists of its simplex, forgetting extra
+levels on side faces. The prescribed circles coincide on overlaps with their
+running-coordinate orientations. Both outer equalities of \eqref{eq:cross}
+survive restriction; Step~2 gives proper arcs in the enlarged rectangles
+without straight germs at forgotten crossings. Apply Steps~4--6 to this
+boundary family and cone to the constant end, identifying the cone with the
+prism relative to its boundary. This works also over a vertex. The designated
+circles retain \eqref{eq:cross} and smoothly varying sheet neighborhoods,
+including at the tip by the constant interval. This proves the induction.
+For the finite gluing use unions of limiting marks at seams; closed incidence,
+area continuity and smooth convergence follow on the incident pieces.
+
+Prepend Step~3. Projection is an integral isomorphism throughout by Step~2
+and homotopy of the projected loops. It is locally constant in continued
+bases by compact witnesses in $U$. Following each parameter to $T$ shows
+that it preserves $\mathfrak q$, locally constant in those bases. The resulting
+frame identification carries the chosen filling by \S\ref{sec:frames}.
+\end{proof}
+
+\section{Area control in a second metric}\label{sec:area}
+
+The selection on a homotopy must satisfy a separate estimate on its ends.
+
+\begin{lemma}\label{lem:prepare}
+Let $H$ be a marked family with the finite null convention on a nonempty
+finite polyhedron in a fixed smooth Riemannian three-sphere, and $Z$ a
+nonempty closed subpolyhedron. For every $\eps>0$ there is a deformation by
+allowed operations with pointwise increase of genus component area at most
+$\eps$ at every time. Its terminal family has a selection $Q$ containing
+the genus component, with continuous local upper pairs, such that
+\begin{equation}\label{eq:ends}
+ \sup m(|Q|)\le\sup k(H)+\eps,\qquad
+ \sup_Z m(|Q|)\le\sup_Z k(H)+\eps .
+\end{equation}
+\end{lemma}
+\begin{proof}
+In \cite[proof of Lemma~5.3, Step~1]{FT} use the area of the center's own
+genus component in the estimate for the sheets labeled one. Projection off
+the small balls bounds their area by that area plus $\eps/2$. Choose all
+neighborhoods centered outside $Z$ disjoint from $Z$. In Step~2 every
+parameter is interior to a full-cutoff set of a retained test; on $Z$ every
+such test is centered on $Z$. Selected preimages pass each of its label-one
+conditions. The arbitrary-subset estimate of \cite[Lemma~5.1]{FT} adds at
+most $\eps/2$ on taking images, giving \eqref{eq:ends}. The pointwise bound
+throughout and the construction of the exact upper pairs in
+\cite[proof of Lemma~5.3, Steps~2--3]{FT} are unchanged.
+\end{proof}
+
+We use the grid homotopy only after moving in a direction of strictly lower
+area. The identifications at both ends will be needed when attaching chains.
+
+\begin{lemma}\label{lem:interpolate}
+Let $T$ be a smooth embedded torus of area $W$ in $(S^3,g)$ and let $D_e$ be
+a smooth family of ambient diffeomorphisms isotopic to the identity, indexed
+by a sphere, with
+\begin{equation}\label{eq:sphere}
+ \max_e\Area_g(D_e T)<W .
+\end{equation}
+There are a normal slab $U$ and a pair tolerance such that for data in
+Setting~\ref{set:tube} on a polyhedron $X$ of dimension at most eight, with
+continuous local upper varifolds and $p(Q)$ within this tolerance of $p(T)$,
+the following holds. For every continuous choice $e(x)$ the families
+$D_{e(x)}F(x)$ and $D_{e(x)}T$ are joined by a marked family with supremum
+of $k_g$ strictly below $W$. It has standard type wherever genus survives.
+The cylinder carries a trivial principal $G_4$-cover identified with the
+frame cover on that locus and a trivialized filling cover. For a fixed frame
+and filling at $T$ their sections at the first end are given by the walls
+and projection of Lemmas~\ref{lem:walls} and \ref{lem:grid}, at the second by
+the fixed choices, both transported by $D_{e(x)}$. The wall paths may be
+restrictions of the same construction on a larger complex of dimension at
+most nine satisfying the same bounds.
+\end{lemma}
+\begin{proof}
+\noindent\textit{Step 1. Area densities.}
+Choose $\max_e\Area_g(D_eT)/W<\kappa<1$. There are ambient diffeomorphisms
+$B_e$ isotopic to the identity through maps $B_{e,t}$ preserving $T$, smooth
+in the parameters, such that $P_e=D_e B_e$ satisfies
+\begin{equation}\label{eq:density}
+ (P_e|_T)^*dA_{D_eT}=\frac{\Area_g(D_eT)}{W}\,dA_T .
+\end{equation}
+Indeed normalize both $dA_T$ and $(D_e|_T)^*dA_{D_eT}$ to probabilities in
+period-one coordinates. For a positive probability density $p_0(u,v)$ put
+$m_0(u)=\int_0^1p_0(u,v)\,dv$. The triangular circle map
+\[
+ (u,v)\longmapsto\left(\int_0^u m_0(s)\,ds,\,
+             \frac{\int_0^v p_0(u,s)\,ds}{m_0(u)}\right)
+\]
+sends that density to uniform measure. Follow the map for the first density
+by the inverse for the second. Interpolate the second density from the first
+to obtain the isotopy and extend in a tube by a height cutoff in time.
+Since $D_eB_{e,t}T=D_eT$, compactness of the family of plane Jacobians,
+\eqref{eq:sphere} and Lemma~\ref{lem:loss} give a uniform gap below $W$ for
+the pushed genus component along this path for sufficiently close pairs.
+The same applies to the walls after pushing by $P_e$.
+
+\medskip\noindent\textit{Step 2. An isolated ordinary value.}
+Choose a smooth metric $h_0$ inducing $g_T=g|_T$ on $T$ and satisfying on
+every two-plane of $S^3$, for all $e$,
+\begin{equation}\label{eq:dominate}
+ dA_{P_e^*g}\le\kappa\,dA_{h_0} .
+\end{equation}
+In normal coordinates start with $(1+q^2)g_T+L_0^2dq^2$. At zero the norm
+of a two-vector for $P_e^*g$ is at most $r_*$ times the norm of its
+horizontal part plus $C$ times the norm of its mixed part in product units,
+where $r_*=\max_e\Area_g(D_eT)/W$ by \eqref{eq:density}. Take $L_0$ so
+$(r_*^2+C^2/L_0^2)^{1/2}<\kappa$. The strict bound persists on a fixed tube.
+Extend the metric smoothly and multiply by a factor at least one rising to
+a sufficiently large constant before leaving that tube. Keep the exact
+formula for $|q|<4a$, with some $a>0$.
+
+Take $U=\{|q|<a\}$ and for $R\ge1$ put $h_R=\mu_R^2 h_0$, with $\mu_R=1$
+through $|q|\le a$, smooth and weakly increasing outwards on either side,
+equal to $R$ from $|q|=2a$ on and throughout the exterior. For any fixed
+$M>W$ and all sufficiently large $R$ the only connected smooth closed
+embedded $h_R$-minimal surface through area $M$ is $T$. A point outside
+$|q|<3a$ costs at least $cR^2$ by minimal surface monotonicity on a fixed
+radius $h_0$-ball in the constant-scaling region. Inside $|q|<3a$, at a
+positive maximum or negative minimum of height on a minimal surface the
+tangent plane is horizontal and the surface Laplacian of $q$ is
+\[
+ \frac{\partial_q\log(\mu_R^2(1+q^2))}{\mu_R^2 L_0^2},
+\]
+strictly of the sign of $q$. Both extrema are impossible. At zero the slice
+is totally geodesic of area $W$. The weighted genus bound therefore leaves
+just one positive ordinary value through $M$, namely $W$.
+
+\medskip\noindent\textit{Step 3. The relative problem.}
+Choose $\eps>0$ with $\kappa(W+5\eps)<W$. Fix the initial tolerance for
+Step~1 and the walls in this $U$, so that Lemma~\ref{lem:grid} applies
+after the walls and the terminal genus components have $h_0$-area at most
+$W+\eps$. This uses Lemma~\ref{lem:walls} and continuity of the fixed metric
+area integrand, not $R$. Use the walls before pushing and write $F_1$ for
+the result. Use the set image of $Q$ and the images of its local upper
+surfaces even if the walls were restricted from a larger domain. They
+satisfy \eqref{eq:upper}; only the genus components must lie in $U_{a/2}$.
+
+Take the homotopy $H$ of Lemma~\ref{lem:grid} on $X\times[0,1]$ from $F_1$
+to $T$ and put $Z=X\times\{0,1\}$. Since its genus components remain in $U$,
+\begin{equation}\label{eq:fixed}
+ \sup k_{h_R}(H)=\sup k_{h_0}(H)\le\max\Area_{h_0}(H)<\infty .
+\end{equation}
+The last bound uses full area continuity on the compact prism. Choose $M$
+greater than both $W+5\eps$ and the right side of \eqref{eq:fixed} plus
+$5\eps$, and only now take $R$ as in Step~2. There is no comparable full
+area bound in $h_R$ for the planar pieces.
+
+Apply Lemma~\ref{lem:prepare} in this fixed metric with allowance $\eps$.
+The input has a handle everywhere and the prism has dimension at most nine.
+By \eqref{eq:ends} the resulting selection has supremum mass less than $M$
+and at most $W+2\eps$ on $Z$. Minimize for this one selection in $h_R$
+relative to $Z$. If the infimum exceeded $W+2\eps$ the boundary gap would
+be strict. The selection has bounded marks, finite nulls, genus at most one
+and continuous upper pairs. Hence \cite[Lemma~6.4]{FT} would give an ordinary
+value in $(W+2\eps,M)$, contrary to Step~2.
+
+Take relative diffeomorphisms with selected supremum less than $W+3\eps$.
+Apply them to the full prepared family, using containment of the genus
+component. They fix the prepared ends. Restore the original ends by the
+preparation paths there, reversed at the far end. Their pointwise bound
+gives $k_{h_R}\le W+3\eps$ on the resulting cylinder. No area bound on the
+isotopy to the relative diffeomorphisms is used.
+
+\medskip\noindent\textit{Step 4. The two sections.}
+Apply $P_{e(x)}$ to the reduced cylinder. By \eqref{eq:dominate} and
+$h_R\ge h_0$ the supremum of $k_g$ is less than $W$. Prepend the right
+reparametrization path and the pushed walls. The far end is $P_eT=D_eT$.
+The original grid prism has the sections given by projection. During
+preparation pull back its trivial four-cover on the whole domain, using
+inverse transport to compare frames wherever a handle survives. Transport
+the filling on the entire prism by \cite[\S4.1, Images of marked families]{FT}.
+These comparisons agree on the common faces of the preparation paths and
+the relatively deformed family, also at planar parameters where the extended
+cover is just the pullback. The isotopy $B_{e,t}$ acts trivially on the
+handle and side of $T$. This gives the prescribed sections at both ends.
+\end{proof}
+
+\section{The attaching cycle}\label{sec:attach}
+
+\begin{setting}\label{set:disk}
+Use Setting~\ref{set:labels} with the common subtraction and radius of
+Lemma~\ref{lem:stabilize}. Let $z\ne0$ have degree $n$, let $W=W(z)$,
+and let $T$ be the torus of Lemma~\ref{lem:local}. Put $p_T=\ind_g T$.
+Fix once per torus the following disk of diffeomorphisms.
+
+By \cite[\S2, p.~6, and Theorem~6.1 and proof, pp.~37--39]{MN} there is
+a smooth family $D_{\mathbf v}$ on the closed unit $p_T$-ball, with
+$D_0=\operatorname{id}$, such that whenever $p(Q)$ is sufficiently close to $p(T)$,
+\begin{equation}\label{eq:localminmax}
+ \max_{|\mathbf v|\le1}m_g((D_{\mathbf v})_\# |Q|)\ge W .
+\end{equation}
+Indeed $T$ is closed, smooth, embedded, minimal, nondegenerate and of
+multiplicity one in the closed three-manifold. The actual selected punctate
+subset is a mod-two boundary with perimeter varifold $|Q|$ by
+\cite[\S4.1]{FT}. Pair closeness gives both flat and varifold closeness.
+For $p_T=0$ the disk is a point and \eqref{eq:localminmax} follows from
+strict local minimality, \cite[Proposition~6.2]{MN} with empty penalty sum.
+
+For $p_T>0$ take the disk with uniformly negative definite Hessian of
+$\mathbf v\mapsto\Area_g(D_{\mathbf v}T)$ on
+the closed ball. The construction starts with negative eigensections, so
+the Hessian is negative definite at zero. Restrict and rescale if necessary:
+by strict concavity and stationarity the omitted annulus has a strict gap
+below $W$ at $T$, hence cannot give \eqref{eq:localminmax} for close pairs.
+In particular \eqref{eq:sphere} holds on the boundary. The Hessian bound
+persists on a convex $d$-ball about $|T|$, since the derivatives through
+order two are integrals of continuous derivatives of plane Jacobians on a
+compact product.
+\end{setting}
+
+We replace the boundary of the high simplices by a cycle on the negative
+sphere, with the same sections on the attaching set.
+
+\begin{lemma}\label{lem:attach}
+In Setting~\ref{set:disk}, $p_T>0$. A test for $z$ can be chosen with a
+decomposition $K=N\cup B$ into subcomplexes and
+\begin{equation}\label{eq:chain}
+ b=b_N+b_B,\qquad c_X=\partial b_N=\partial b_B,\qquad
+ X=\supp c_X\subset N\cap B,
+\end{equation}
+where the subchains lie in the indicated complexes, $c_X\ne0$ and the
+selected cost on $B$ has supremum less than $W$. On $N$ the labels vanish
+and the four-cover and filling cover have sections. There is a continuous
+map $e:X\to S^{p_T-1}$ and a marked cylinder from $F|_X$ to $D_{e(x)}T$
+with zero labels and supremum of genus component area less than $W$.
+Its extended frame and filling sections match those of $N$ at the bottom
+and the transports by $D_e$ of a fixed frame and filling at $T$ at the top.
+\end{lemma}
+\begin{proof}
+Choose the pair tolerance for \eqref{eq:localminmax} and, if $p_T>0$, strictly
+inside the Hessian neighborhood and small enough for
+Lemma~\ref{lem:interpolate}, including its walls and grid. For $p_T=0$ impose
+the wall and grid tolerances for any fixed small slab. By Lemma~\ref{lem:loss}
+choose a smaller tolerance on an upper surface ensuring these bounds for
+every intermediate selection containing the genus component. Localize in
+Lemma~\ref{lem:local} with less than half this smaller tolerance, fixing
+$\eta$ before the final excess. Denote the transported family and selection
+by $F,Q$.
+
+The compact set $\mathscr K=\{x\in Y:m_g(|Q(x)|)\ge W-\eta\}$ lies in
+$\operatorname{int}_K Y$. At each of its points the continuous upper pair
+agrees with the selection. Thus on an open neighborhood $O$ inside that
+interior the actual selection satisfies the required bounds, by applying
+Lemma~\ref{lem:loss} to the upper surfaces. There is one standard handle
+and the label is zero there.
+
+Subdivide compatibly with $Y$ so every closed simplex meeting $\mathscr K$
+lies in $O$. Take these simplices and their faces for $N$, and the closed
+simplices missing $\mathscr K$ for $B$. Then $N\cap B$ misses $\mathscr K$,
+and on $B$ selected cost is at most $W-\min(\eta,\delta)$, including outside
+$Y$. Assign the top simplices of $b$ meeting $\mathscr K$ to $b_N$ and the
+others to $b_B$. This gives \eqref{eq:chain} and $\dim X\le n-1$. An empty
+$N$ would already give a lower competitor.
+
+Perform the walls on a copy of all of $N$. Compare by projection after the
+walls using Lemma~\ref{lem:grid} on $N$, of dimension at most nine. Fix one
+model frame at $T$ and the associated filling and carry them back by this
+comparison. If $c_X=0$, the cycle $b_N$ has zero numbers since its covers
+are trivial. Then $b_B$ gives a lower competitor for $z$. Thus $X$ is
+nonempty. On $X$ the selected mass is at most $W-\eta$, impossible for
+$p_T=0$ by \eqref{eq:localminmax}.
+
+On $X$ take a finite partition of unity average $V_x$ of local upper
+varifolds. By center equality shrink the neighborhoods so each field has
+mass less than $W-\eta/2$ and lies in the convex Hessian neighborhood.
+The average is continuous, has these same bounds and dominates $|Q(x)|$.
+Consequently
+\begin{equation}\label{eq:concave}
+ A_x(\mathbf v)=m_g((D_{\mathbf v})_\# V_x),\qquad
+ A_x(0)<W\le\max A_x .
+\end{equation}
+The second inequality follows from \eqref{eq:localminmax} for the actual
+selection and domination on the entire disk. Strict concavity in
+\eqref{eq:concave} implies $\nabla A_x(0)\ne0$. The gradient is continuous, so
+\begin{equation}\label{eq:direction}
+ e(x)=-\frac{\nabla A_x(0)}{|\nabla A_x(0)|}
+\end{equation}
+is continuous. Along $D_{te(x)}F(x)$ the genus component area is at most
+$A_x(te(x))\le A_x(0)$ by concavity. At the far end apply
+Lemma~\ref{lem:interpolate} on $X$, of dimension at most eight, with the
+restriction of the very same walls on $N$. The grid homotopy on $X$ may
+be chosen separately: its frame identification is projection after those
+walls. Transport along the first path therefore gives exactly the prescribed
+sections at the two ends of the concatenation.
+\end{proof}
+
+\section{Cancellation and proof of Theorem A}\label{sec:count}
+
+For \eqref{eq:chain} and \eqref{eq:direction} call
+$e_*[c_X]\in H_{n-1}(S^{p_T-1};\FF)$ the
+\emph{attaching class}. We give the replacement also for two tests, without
+identifying their parameter spaces.
+
+\begin{lemma}\label{lem:cancel}
+Take one or two constructions of Lemma~\ref{lem:attach} in the same degree
+and at the same torus in Setting~\ref{set:disk}, with the same negative disk,
+frame and filling. If the sum of the attaching classes vanishes, the sum of
+the vectors is realizable with supremum cost strictly below $W$ at the same
+$\varpi,\radT$.
+\end{lemma}
+\begin{proof}
+Use disjoint union in \eqref{eq:chain} for two tests. Model the sphere by
+radial projection of the boundary of a $p_T$-simplex containing zero in its
+interior. Subdivide $X$ and take a simplicial approximation $f_\Delta$ to
+$e$, assigning vertices by the open star condition. On each simplex the
+image of a point and the assigned vertices of its minimal face lie in a
+common target face. Interpolation there followed by radial projection gives
+the homotopy. Extend subdivisions from subcomplexes by coning subdivided
+boundaries in increasing dimension.
+
+Count tuples with repeated vertices as zero. This commutes with boundary
+since the only possibly nondegenerate faces of such a tuple occur in equal
+pairs. In degree $n-1<p_T-1$ cone the image cycle to a target vertex: each
+cone uses at most $n+1\le p_T$ vertices. Above dimension $p_T-1$ the image
+chain vanishes. In degree $n-1=p_T-1>0$ the facet coefficients agree across
+each ridge, so the only nonzero cycle is the sum of all facets. In particular
+under the vanishing hypothesis $(f_\Delta)_\# c_X$ bounds on the target,
+also for $p_T=1$ since $n-1>0$.
+
+Attach the cylinder of Lemma~\ref{lem:attach} along $X\subset B$, followed
+by the homotopy to $f_\Delta$ evaluated on the strictly low sphere family.
+Use the prism chains on $c_X$. To pass from the last copy of $X$ to the
+target, take disjoint source and target vertices. For each ordered simplex
+$[v_0,\ldots,v_m]$ of this copy add the simplices on the distinct vertices
+of the lists
+\begin{equation}\label{eq:bridge}
+ [v_0,\ldots,v_i,f_\Delta(v_i),\ldots,f_\Delta(v_m)],\qquad 0\le i\le m,
+\end{equation}
+and all their faces. Map to the target by $f_\Delta$ on the source and the
+identity on the target. The sum of \eqref{eq:bridge} over $c_X$, with the
+repetition convention, has boundary $c_X+(f_\Delta)_\# c_X$: successive
+switch faces cancel and side faces are prisms on $\partial c_X=0$. This also
+gives the boundary formula on the two cylinders. Add the bounding chain
+on the target, keeping only the needed target faces. The bridge has dimension
+at most $\dim X+1\le n$; the replacement has dimension at most $n$ even
+when $p_T>n$. On the last cylinder, bridge and target faces use pullbacks of
+$D_eT$ with zero labels and the fixed transported sections.
+
+The resulting chain has boundary $c_X$. Add it to $b_B$, attaching only
+along $X$. The family is marked by finite gluing, with positive members on
+the old seam; the labels agree. Glue the principal cover of $B$ by its
+chosen section on $X$ to the trivial cover of the replacement. The frame
+identifications on surviving loci agree by Lemma~\ref{lem:attach}, and the
+actual filling cover has the matching section as well. Locally choose
+sections on both sides agreeing at a seam point: their transition in the
+discrete group is constant on a sufficiently small part of the seam.
+
+On $N$ use the prescribed sections for vertex lifts and extend these choices
+to $B$, keeping them on all of $N\cap B$. Use identical lifts on the retained
+complex after common subdivision, and the matching sections on the replacement.
+All three edge discrepancies vanish on every removed simplex and on the
+replacement. Thus \eqref{eq:numbers} has identical contributions on $b_B$
+and zero elsewhere in both cycles. This needs agreement of sections on
+all of $X$, even if disconnected. The retained and new parts have uniform
+gaps below $W$, proving the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem A]
+Use Lemma~\ref{lem:metric} and Settings~\ref{set:labels} and \ref{set:disk}.
+For each nonzero vector the attaching class is nonzero by
+Lemma~\ref{lem:cancel} and the definition of $W(z)$. Since $n\ge5$, this
+forces $p_T=n$.
+
+In degree $5+j$ the filtration runs from zero to $\FF^{I_j}$ by
+Lemmas~\ref{lem:start} and \ref{lem:stabilize}. Its jumps occur at the
+finitely many widths of nonzero vectors. If a jump at $W$ had rank at least
+two, take two vectors independent modulo the subspace realizable strictly
+below $W$. Both and their sum have width $W$ by disjoint union and the
+definition of the infimum. By separation the torus is the same. Use the
+same disk and sections at $T$ for the two constructions. Their attaching
+classes are the nonzero element of the same one-dimensional group, so cancel.
+Lemma~\ref{lem:cancel} realizes the sum strictly below $W$, a contradiction.
+
+Thus each jump contributes one dimension. Different degrees cannot share a
+value, since its unique torus has index equal to the degree. The cardinalities
+of $I_j$ give at least $1,2,3,2,1$ distinct images of indices $5,6,7,8,9$,
+respectively, all of area at most $A(g)<b_0$. By Lemma~\ref{lem:metric}
+they are graphs over distinct original minimal tori for $g_0$, with unchanged
+indices.
+\end{proof}
+
+\begin{thebibliography}{99}
+\bibitem{CL} A.~C.-P.~Chu and Y.~Li, \emph{Existence of 5 minimal tori in
+3-spheres of positive Ricci curvature}, arXiv:2409.09315v2 (2025).
+\bibitem{FT} \emph{Existence of five embedded minimal tori in $S^3$ with an arbitrary metric}, preprint (2026), \url{https://github.com/qinz1yang/MinimalTori}.
+\bibitem{Ha} A.~Hatcher, \emph{The Kirby torus trick for surfaces},
+arXiv:1312.3518v3 (2025).
+\bibitem{LW} J.~Li and J.~A.~Watts, \emph{The orientation-preserving
+diffeomorphism group of $S^2$ deforms to $\mathrm{SO}(3)$ smoothly},
+arXiv:0912.2877v2 (2010).
+\bibitem{MN} F.~C.~Marques and A.~Neves, \emph{Morse index of multiplicity
+one min-max minimal hypersurfaces}, arXiv:1803.04273v2 (2019).
+\end{thebibliography}
+\end{document}
