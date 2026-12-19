@@ -615,7 +615,7 @@ $\omega_\circ$ reverses both, and swapping $\omega_\circ,*\omega_\circ$ intercha
 one and wedge square zero, hence is simple by the skew normal form. The deck characters given by the
 signs on these two spheres therefore restrict to $a_+,a_-$ up to naming.
 
-To identify this parametrization with \cite[\S5, A 9-parameter family of tori]{LW}, use quaternions.
+To identify this parametrization with that in \cite[\S5.1]{LW}, use quaternions (cf.~\cite[\S4, (4.14)--(4.16)]{KtF}).
 For imaginary unit quaternions $u,v$, the equation $ux=xv$ defines a real two-plane: choosing one unit
 solution $x_0$ by conjugacy of imaginary units, the solutions are $x_0\operatorname{span}(1,v)$. Its
 orthogonal complement is given by $ux=-xv$. The self-adjoint involution $x\mapsto-uxv$ has these as its
@@ -633,12 +633,12 @@ $\cos(\pi/4+t)$ and $\sin(\pi/4+t)$ in these planes and apply
 \begin{equation}\label{eq:conformal-map}
  F_{z_\circ}(x)=\frac{1-|{z_\circ}|^2}{|x-{z_\circ}|^2}(x-{z_\circ})-{z_\circ}.
 \end{equation}
-This is the family in \cite[\S5, A 9-parameter family of tori]{LW}, with the parallel
+This is the family in \cite[\S5.1]{LW}, with the parallel
 parameter scaled so that $t$ is signed distance. We use it only for small $|t|+|{z_\circ}|$.
 
 Let $\mathcal L_{\pm}$ over $\mathcal C$ be the real sign line for interchanging the two planes (cf.~\cite[\S5.2, (5.1)]{CL}). Write
-$R_{\Pi_\circ}=\operatorname{pr}_{\Pi_\circ}-\operatorname{pr}_{{\Pi_\circ}^\perp}$. The parallel direction and the conformal directions in \eqref{eq:conformal-map} from
-\cite[\S5, A 9-parameter family of tori]{LW} form $\mathcal L_{\pm}\oplus\mathbb R^4$. Identify this
+$R_{\Pi_\circ}=\operatorname{pr}_{\Pi_\circ}-\operatorname{pr}_{{\Pi_\circ}^\perp}$. In the family of \cite[\S5.1]{LW}, exchange negates the parallel parameter and fixes the four parameters of \eqref{eq:conformal-map}.
+Thus the parameter bundle is $\mathcal L_{\pm}\oplus\mathbb R^4$. Identify this
 with $5\mathcal L_{\pm}$ by $(t,{z_\circ})\mapsto(t,R_{\Pi_\circ}{z_\circ})$: $R_{\Pi_\circ}$ negates on exchange and is orthogonal. Take
 the unit disk $\mathcal D$ with boundary $\mathcal D_0$; the product-ball and Euclidean-ball versions
 are fiberwise radially homeomorphic. Denote the two frame characters pulled back from $\mathcal C$ by
@@ -784,7 +784,7 @@ X_{\mathbf c}/\mathcal P_{\mathbf c}$. For the fiber inclusion $d_{\mathbf c}$ w
  d_{\mathbf c}^*\mathfrak u=i_{\mathbf c}^*k_{\mathbf c}^*\widehat{\mathfrak u},\qquad
  \langle d_{\mathbf c}^*\mathfrak u,[\mathcal D_{\mathbf c},\partial\mathcal D_{\mathbf c}]\rangle=1.
 \end{equation}
-Thus $\mathfrak u$ is the mod-two Thom class and
+Thus $\mathfrak u$ is the mod-two Thom class (cf.~\cite[\S5.2 and Proposition~5.4]{LW} for the degree shift in relative homology) and
 
 \begin{equation}\label{eq:disk-product} \mathfrak u\alpha_+^2\alpha_-^2\ne0\quad\text{in }H^9(\mathcal D,\mathcal D_0). \end{equation}
 
@@ -792,7 +792,7 @@ Indeed the Thom isomorphism evaluates \eqref{eq:disk-product} on the relative fu
 $\langle a_+^2a_-^2,[\mathcal C]\rangle=1$.
 
 Put $\delta_1=\delta_2=\alpha_+$, $\delta_3=\delta_4=\alpha_-$ and
-$\mathfrak u_j=\mathfrak u\delta_1\cdots\delta_j$, $0\le j\le4$ (cf.~\cite[\S3.5, Theorem~3.13; proofs of Claims~5.5 and~5.7]{CL}). For index $j$ take any closed
+$\mathfrak u_j=\mathfrak u\delta_1\cdots\delta_j$, $0\le j\le4$ (cf.~\cite[\S3.5, Theorem~3.13; proofs of Claims~5.5 and~5.7]{CL} and \cite[\S5.4, Theorem~5.5]{LW}). For index $j$ take any closed
 subpolyhedron ${\mathcal{K}}\subset\mathcal D$ containing $\mathcal D_0$ with
 $\mathfrak u_j|_{({\mathcal{K}},\mathcal D_0)}\ne0$. The module law implies nonvanishing at every smaller
 index. Put $X_{\mathcal{K}}={\mathcal{K}}\cup_{\mathcal D_0}\mathcal P$. With the corresponding inclusions
@@ -1349,7 +1349,7 @@ Thus different preimages of an affine point do not introduce infinitely many exc
 cylinder can be reparametrized this way at both ends. This explains why deformations on $\mathcal D_0$
 need not be fixed or area controlled in an auxiliary metric.
 
-\smallskip\noindent\emph{Relative descent.}
+\smallskip\noindent\emph{Relative descent} (cf.~\cite[proof of Theorem~6.1, Claim~6.3]{MNLS}, \cite[Appendix~E]{WZ} and \cite[proof of Theorem~5.5]{LW}).
 Let $j\ge1$ and let a compact $\mathcal{K}_+\subset {\mathcal{K}}$ lie in an open set $O$ of surviving
 handles with trivial integral transport, disjoint from $\mathcal D_0$. By
 \eqref{eq:intersection-coordinates} and the signed action of Section~\ref{r:6}, both
@@ -1415,7 +1415,7 @@ Smoothness in $U$ need only hold eventually. It suffices to assume the exclusion
 supported isotopies.
 \end{lemma}
 \begin{proof}\label{proof:10}
-For ambient stability \cite[Definition~1.23]{WZ}, apply the flow test of
+For ambient stability \cite[Definition~1.1, (1.3)]{WZ}, apply the flow test of
 \cite[proof of Lemma~3.3, pp.~18--19]{WZ}. Along any fixed compactly supported flow $\varphi_u$ in $U$,
 the cost of the transported pair $(V,E)$ is
 \begin{equation}\label{eq:chain-flow}
@@ -1570,7 +1570,7 @@ and nonpositive on the bottom in the respective outward tests. The two inequalit
 therefore give the required signs. The ambient flow test moves all copies together.
 
 Take a global limit $\bar{\vec P}^*$ as $k\to\infty$. It equals $\bar{\vec P}$ off $\overline O$ and has
-cost $d_0$ by \eqref{eq:successive-cost}. Apply \cite[Proposition~1.24, proof of (i)--(ii)]{WZ}
+cost $d_0$ by \eqref{eq:successive-cost}. Apply \cite[Proposition~1.24, (1)--(2) and the proof of~(ii)]{WZ}
 on each $O'\Subset O$, eventually contained in $O_k$, with bounded mass and fixed
 prescription. The path cap plus $\|h_0\|_\infty\operatorname{Vol}(M)$ bounds area.
 Positivity is used for the chamber conclusions, not for compactness.
@@ -3103,7 +3103,7 @@ selected cycle, not the upper average.
 In Setting~\ref{set:12}, suppose the only ordinary target is a nondegenerate minimal sphere $B$ of
 weight one, and the selection contains the component carrying genus of a full family with only finite
 null members, with upper subcollections in that family. Then by generated operations relative to $Z$
-the component supremum can be made $<W$. Take $\Sigma=B$ and \emph{the family constructed in
+the component supremum can be made $<W$ (cf.~the exclusion of a sphere in Case~I of the proof of \cite[Theorem~3.3]{LW}). Take $\Sigma=B$ and \emph{the family constructed in
 Lemma~\ref{lem:moments}}. Put $\mathscr A(V,\mathbf{v})=\mathbf{M}(({\Psi^\Sigma}_{\mathbf{v}})_\# V)$ and $\ell_\Sigma(V)=\partial_{\mathbf{v}} \mathscr A(V,0)$. For $p_\Sigma>0$ its
 velocities at zero are the negative normal eigenfields times the common positive rescaling, so the
 reference Hessian is negative definite by stationarity. Hence for some $a>0$ and all nearby varifolds,
@@ -7387,12 +7387,17 @@ X.~Li and Z.~Wang, \emph{Existence of embedded minimal tori in three-spheres wit
 C.~De Lellis and F.~Pellandini, \emph{Genus bounds for minimal surfaces arising from min-max constructions}, J. Reine Angew. Math. \textbf{644} (2010), 47--99.
 \bibitem{Kt}
 D.~Ketover, \emph{Genus bounds for min-max minimal surfaces}, arXiv:1312.2666v2 (2016).
+\bibitem{KtF}
+D.~Ketover, \emph{Flipping Heegaard splittings and minimal surfaces}, arXiv:2211.03745v1 (2022).
 
 \bibitem{CS}
 A.~C.-P. Chu and D.~Stern, \emph{Minimal surface doublings and electrostatics for Schr\"odinger operators}, arXiv:2509.18630v1 (2025).
 
 \bibitem{KM}
 N.~Kapouleas and P.~McGrath, \emph{Generalizing the linearized doubling approach, I: General theory and new minimal surfaces and self-shrinkers}, arXiv:2001.04240v4 (2022).
+
+\bibitem{MNLS}
+F.~C. Marques and A.~Neves, \emph{Existence of infinitely many minimal hypersurfaces in positive Ricci curvature}, arXiv:1311.6501v2 (2016).
 
 \bibitem{MN}
 F.~C. Marques and A.~Neves, \emph{Morse index of multiplicity one min-max minimal hypersurfaces}, arXiv:1803.04273v2 (2019).

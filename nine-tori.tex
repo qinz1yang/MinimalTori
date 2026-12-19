@@ -35,7 +35,9 @@ Then $(S^3,g)$ contains at least nine geometrically distinct smooth closed
 embedded minimal tori, with Morse indices $5,6,6,7,7,7,8,8,9$.
 \end{theoremA}
 
-In particular the hypothesis holds for every bumpy metric. We count images,
+In particular the hypothesis holds for every bumpy metric. For bumpy metrics
+of positive Ricci curvature, Theorem A was proved by Li and Wang
+\cite[Theorem~1.1]{LW}. We count images,
 including knotted tori. Fix an orientation of $S^3$. Every connected closed
 embedded surface separates and is two-sided. For a minimal surface $S$ with
 unit normal $\nu$ and second fundamental form $\mathrm{II}_S$ put
@@ -412,7 +414,7 @@ sign cover on the whole disk is thereby identified with the frame cover
 wherever there is a handle, with classes the stated $\alpha_+,\alpha_-$.
 
 For $(r,t)\in\mathcal E_j$ take the relative fundamental chain of the disk
-bundle over a coordinate $\RP^r\times\RP^t$. The equivariant subdivisions in
+bundle over a coordinate $\RP^r\times\RP^t$ (cf.~\cite[\S5.2]{LW}). The equivariant subdivisions in
 \cite[\S4.3]{FT} include these subbundles by using coordinate subspheres.
 By \cite[(4.5)]{FT} the relative class has fiber number one, including over
 a point. Thus the Thom isomorphism gives, for $(r',t')\in\mathcal E_j$,
@@ -512,7 +514,8 @@ not the numbers of marks.
 \subsection{The filtration}\label{sub:filtration}
 Fix the characters of Lemma~\ref{lem:start}. For a nonzero vector let
 $L(z)$ be the infimum over its tests of
-$\sup_{\mathcal K}\mathfrak a_g(F)$. All test domains embed as subpolyhedra
+$\sup_{\mathcal K}\mathfrak a_g(F)$ (cf.~\cite[Theorem~3.3]{LW} for the
+relative homology width). All test domains embed as subpolyhedra
 of $\R^{19}$ by general affine position of the vertices: two simplices use
 at most twenty vertices. This applies anew after each gluing.
 
@@ -1190,7 +1193,9 @@ Lemma~\ref{lem:transport} for the pointwise bound throughout the path.
 \end{proof}
 
 We use the grid homotopy only after moving in a direction of strictly lower
-area. The identifications at both ends will be needed when attaching chains.
+area. For area control by a change of metric and relative min-max,
+cf.~\cite[proof of Proposition~2.4]{LW}. The identifications at both ends
+will be needed when attaching chains.
 
 \begin{lemma}\label{lem:interpolate}
 Let $T$ be a smooth embedded torus of area $a_T$ in $(S^3,g)$ and let $D_e$ be
@@ -1351,7 +1356,9 @@ compact product.
 \end{setting}
 
 We replace the boundary of the high simplices by a cycle on the negative
-sphere, with the same sections on the attaching set.
+sphere (cf.~\cite[proof of Theorem~7.2, pp.~42--46]{MN} and
+\cite[proof of Theorem~3.2, pp.~10--11]{LW}). We keep the same sections
+on the attaching set.
 
 \begin{lemma}\label{lem:attach}
 In Setting~\ref{set:disk}, $p_T>0$. A test for $z$ can be chosen with a
@@ -1526,11 +1533,13 @@ same disk and sections at $T$ for the two constructions. Their attaching
 classes are the nonzero element of the same one-dimensional group, so cancel.
 Lemma~\ref{lem:cancel} realizes the sum strictly below $W$, a contradiction.
 
-Thus each jump contributes one dimension. There are only finitely many
+Thus each jump contributes one dimension
+(cf.~\cite[Proposition~3.6 and its proof]{MMN} and
+\cite[Proposition~4.1 and its proof]{LW}). There are only finitely many
 widths since there are finitely many vectors. Different degrees cannot share a
 value, since its unique torus has index equal to the degree. The cardinalities
 of $\mathcal{E}_j$ give at least $1,2,3,2,1$ distinct images of indices $5,6,7,8,9$,
-respectively, all of area at most $A_{\mathcal D}(g)<b_0$. By Lemma~\ref{lem:metric}
+respectively (cf.~\cite[Theorem~1.2 and Proposition~5.4]{LW}), all of area at most $A_{\mathcal D}(g)<b_0$. By Lemma~\ref{lem:metric}
 they are graphs over distinct original minimal tori for $g_0$, with unchanged
 indices.
 \end{proof}
@@ -1539,8 +1548,15 @@ indices.
 \bibitem{FT} \emph{Existence of five embedded minimal tori in $S^3$ with an arbitrary metric}, preprint (2026), \url{https://github.com/qinz1yang/MinimalTori}.
 \bibitem{Ha} A.~Hatcher, \emph{The Kirby torus trick for surfaces},
 arXiv:1312.3518v3 (2025).
+\bibitem{LW} X.~Li and Z.~Wang, \emph{Existence of embedded minimal tori in
+three-spheres with positive Ricci curvature}, arXiv:2409.10391v1 (2024).
 \bibitem{LiWatts} J.~Li and J.~A.~Watts, \emph{The orientation-preserving
 diffeomorphism group of $S^2$ deforms to $\mathrm{SO}(3)$ smoothly},
 arXiv:0912.2877v2 (2010).
+\bibitem{MMN} F.~C. Marques, R.~Montezuma and A.~Neves,
+\emph{Morse inequalities for the area functional},
+arXiv:2003.01301v1 (2020).
+\bibitem{MN} F.~C. Marques and A.~Neves, \emph{Morse index of multiplicity
+one min-max minimal hypersurfaces}, arXiv:1803.04273v2 (2019).
 \end{thebibliography}
 \end{document}
