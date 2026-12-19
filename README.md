@@ -10,8 +10,8 @@ The proof of Theorem 2 uses the results of the first paper.
 
 ## Files
 
-- `five-tori.tex`, `five-tori.pdf`: *Existence of five embedded minimal tori in $S^3$ with an arbitrary metric* (Theorem 1).
-- `nine-tori.tex`, `nine-tori.pdf`: *Existence of nine embedded minimal tori in $S^3$ with a bumpy metric* (Theorem 2).
+- `five-tori.tex`, `five-tori.pdf`: *Existence of five embedded minimal tori in $`S^3`$ with an arbitrary metric* (Theorem 1).
+- `nine-tori.tex`, `nine-tori.pdf`: *Existence of nine embedded minimal tori in $`S^3`$ with a bumpy metric* (Theorem 2).
 - `alternative/five-tori.tex`, `alternative/five-tori.pdf`: another proof of Theorem 1.
 
 ## Acknowledgements
