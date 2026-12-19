@@ -12,6 +12,7 @@ The proof of Theorem 2 uses the results of the first paper.
 
 - `five-tori.tex`, `five-tori.pdf`: *Existence of five embedded minimal tori in $S^3$ with an arbitrary metric* (Theorem 1).
 - `nine-tori.tex`, `nine-tori.pdf`: *Existence of nine embedded minimal tori in $S^3$ with a bumpy metric* (Theorem 2).
+- `alternative/five-tori.tex`, `alternative/five-tori.pdf`: another proof of Theorem 1.
 
 ## Acknowledgements
 
@@ -19,4 +20,4 @@ We thank the [humanfia](https://humanfia.ai) team at NVIDIA for their support of
 
 ## Version
 
-Preprints, version of 17 December 2026. Corrections will be posted here.
+Preprints, version of 18 December 2026. Corrections will be posted here.
